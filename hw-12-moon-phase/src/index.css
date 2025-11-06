@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;background:#f6f7fb;color:#0f1720;font:14px/1.4 Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+.wrap{max-width:1200px;margin:16px auto;padding:18px 20px 28px;background:#fff;border:1px solid #e7e9ee;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.title{display:flex;align-items:center;gap:10px;font-size:26px;font-weight:800;margin-bottom:10px}
+.controls{display:grid;grid-template-columns:1fr 1fr auto;gap:16px;align-items:end;margin-bottom:12px}
+.date-block{background:#fafbfe;border:1px solid #eceff4;border-radius:10px;padding:10px 12px}
+.label{font-size:12px;color:#6b7280;margin-bottom:6px}
+.date-row{display:flex;gap:8px}
+.date-row select{height:36px;border:1px solid #d9dde6;border-radius:8px;background:#fff;padding:0 10px;font-weight:600}
+.prec-block{display:grid;align-content:start;gap:6px;padding:6px 12px}
+.prec-label{font-size:12px;color:#6b7280}
+.prec-val{font-size:14px}
+.prec-block input[type=range]{width:280px;accent-color:#ff7a00}
+.action{display:grid;align-content:end}
+.btn{height:40px;padding:0 18px;border:0;border-radius:8px;background:#ff7a00;color:#fff;font-weight:800;cursor:pointer}
+.btn:hover{filter:brightness(.98)}
+.bar{height:6px;background:#eceff3;border-radius:4px;overflow:hidden;margin:12px 0 10px}
+.bar-fill{height:100%;background:#25323a;transition:width .08s linear}
+
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:8px}
+.cell-label{color:#6b7280;margin-bottom:6px}
+.cell-value{font-size:42px;font-weight:800}
+.cell-title{font-size:28px;font-weight:700;line-height:1.2}
+.full{grid-column:1/-1}
+.dir{margin-top:6px;font-size:28px;font-weight:800}
+
+.placeholder{height:180px;display:grid;place-items:center;color:#7b8190}
+
+.footer-actions{margin-top:24px;display:flex;gap:14px;justify-content:flex-end}
+.mini{height:34px;padding:0 12px;border-radius:8px;border:1px solid #d3d8e1;background:#f6f8fb;font-weight:700;cursor:pointer}
+
+@media (max-width:940px){
+  .controls{grid-template-columns:1fr;align-items:start}
+  .prec-block input[type=range]{width:100%}
+  .results{grid-template-columns:1fr}
+}
